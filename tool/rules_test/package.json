@@ -1,0 +1,19 @@
+{
+  "name": "bidradar-firestore-rules-tests",
+  "private": true,
+  "scripts": {
+    "test": "firebase emulators:exec --config ../../firebase.json --project demo-bidradar-rules --only firestore \"node --test\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "5.0.0",
+    "firebase": "12.19.0",
+    "firebase-tools": "15.37.0"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "1.14.7",
+    "@opentelemetry/core": "2.8.0",
+    "glob": "14.0.2",
+    "minimatch": "11.0.1",
+    "uuid": "11.1.1"
+  }
+}
